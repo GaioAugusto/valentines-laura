@@ -4,31 +4,46 @@ import { Envelope } from "./components/Envelope";
 import { AppGlobalStyle } from "./styles";
 import { TextBox } from "./components/TextBox";
 
-const Page = styled.div`
-  min-height: 100vh;
-  width: 100%;
-  display: grid;
-  place-items: center;
-  background: #3b4049;
+const EnvelopeParentDiv = styled.div`
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5%;
 `;
 
 const Dock = styled.div`
-  position: fixed;
-  right: 24px;
-  bottom: 24px;
-
   display: flex;
-  align-items: flex-end;
+  justify-content: end;
+  align-items: end;
   gap: 12px;
+`;
+
+const TitleWrapper = styled.div`
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding-top: 32px;
+
+  color: #e5e7eb;
+  font-size: 350%;
+  font-family: "Loved by the King", cursive;
+
+  letter-spacing: 0.3px;
 `;
 
 function App() {
   return (
     <>
       <AppGlobalStyle />
-      <Page>
+      <TitleWrapper>
+        <p>From: Gaio Augusto</p>
+        <p>To: Laura Landau</p>
+      </TitleWrapper>
+      <EnvelopeParentDiv>
         <Envelope />
-      </Page>
+      </EnvelopeParentDiv>
+
       <Dock>
         <TextBox />
         <PenguinIcon size={220} />

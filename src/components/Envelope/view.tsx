@@ -4,9 +4,9 @@ import { EnvelopeViewProps } from "./types";
 
 type ComponentType = React.FC<EnvelopeViewProps>;
 
-export const EnvelopeView: ComponentType = () => {
+export const EnvelopeView: ComponentType = (props) => {
   return (
-    <Wrapper>
+    <Wrapper onClick={props.handleClick} role="button" tabIndex={0}>
       <LidOne className="lid-one" />
       <LidTwo className="lid-two" />
       <EnvelopeShape />

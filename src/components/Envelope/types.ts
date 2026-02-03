@@ -1,2 +1,4 @@
 export interface EnvelopeProps {}
-export interface EnvelopeViewProps {}
+export interface EnvelopeViewProps {
+  readonly handleClick: () => void;
+}

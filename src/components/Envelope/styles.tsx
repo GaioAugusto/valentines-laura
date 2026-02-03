@@ -3,7 +3,7 @@ import styled from "styled-components";
 export const Wrapper = styled.div`
   height: 200px;
   width: 300px;
-  background-color: #3760c9;
+  background-color: #fff9c2;
   position: relative;
   display: flex;
   justify-content: center;
@@ -41,14 +41,14 @@ const LidBase = styled.div`
 `;
 
 export const LidOne = styled(LidBase)`
-  border-top: 100px solid #658ced;
+  border-top: 100px solid #fff9c2;
   transform: rotateX(0deg);
   z-index: 3;
   transition-delay: 0.75s;
 `;
 
 export const LidTwo = styled(LidBase)`
-  border-top: 100px solid #3760c9;
+  border-top: 100px solid #fff9c2;
   transform: rotateX(90deg);
   z-index: 1;
   transition-delay: 0.5s;
@@ -62,9 +62,9 @@ export const EnvelopeShape = styled.div`
   left: 0;
 
   border-top: 100px solid transparent;
-  border-right: 150px solid #c4dff0;
-  border-bottom: 100px solid #c4dff0;
-  border-left: 150px solid #a4d4f2;
+  border-right: 150px solid #ffd5b3;
+  border-bottom: 100px solid #ffd5b3;
+  border-left: 150px solid #fde7b1;
 
   z-index: 3;
 `;
