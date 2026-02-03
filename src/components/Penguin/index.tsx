@@ -1,3 +1,5 @@
+import styled from "styled-components";
+
 const PenguinIcon = ({
   size = 220,
   color = "#000000",

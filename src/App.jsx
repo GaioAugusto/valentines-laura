@@ -2,6 +2,7 @@ import styled from "styled-components";
 import PenguinIcon from "./components/Penguin";
 import { Envelope } from "./components/Envelope";
 import { AppGlobalStyle } from "./styles";
+import { TextBox } from "./components/TextBox";
 
 const Page = styled.div`
   min-height: 100vh;
@@ -11,24 +12,27 @@ const Page = styled.div`
   background: #3b4049;
 `;
 
-const PenguinWrap = styled.div`
+const Dock = styled.div`
   position: fixed;
   right: 24px;
   bottom: 24px;
-  z-index: 10;
-  pointer-events: none;
+
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
 `;
 
 function App() {
   return (
     <>
       <AppGlobalStyle />
-      <PenguinWrap>
-        <PenguinIcon size={220} />
-      </PenguinWrap>
       <Page>
         <Envelope />
       </Page>
+      <Dock>
+        <TextBox />
+        <PenguinIcon size={220} />
+      </Dock>
     </>
   );
 }
