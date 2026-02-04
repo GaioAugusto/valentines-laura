@@ -1,8 +1,12 @@
+import React from "react";
+import { Routes, Route } from "react-router-dom";
 import styled from "styled-components";
+
+import { AppGlobalStyle } from "./styles";
 import PenguinIcon from "./components/Penguin";
 import { Envelope } from "./components/Envelope";
-import { AppGlobalStyle } from "./styles";
 import { TextBox } from "./components/TextBox";
+import { FinalPage } from "./components/FinalPage";
 
 const EnvelopeParentDiv = styled.div`
   display: flex;
@@ -23,7 +27,6 @@ const TitleWrapper = styled.div`
   flex-direction: column;
   align-items: center;
   gap: 6px;
-  padding-top: 32px;
 
   color: #e5e7eb;
   font-size: 350%;
@@ -32,24 +35,30 @@ const TitleWrapper = styled.div`
   letter-spacing: 0.3px;
 `;
 
-function App() {
-  return (
-    <>
-      <AppGlobalStyle />
-      <TitleWrapper>
-        <p>From: Gaio Augusto</p>
-        <p>To: Laura Landau</p>
-      </TitleWrapper>
-      <EnvelopeParentDiv>
-        <Envelope />
-      </EnvelopeParentDiv>
+const HomePage = () => (
+  <>
+    <AppGlobalStyle />
+    <TitleWrapper>
+      <p>From: Gaio Augusto</p>
+      <p>To: Laura Landau</p>
+    </TitleWrapper>
 
-      <Dock>
-        <TextBox />
-        <PenguinIcon size={220} />
-      </Dock>
-    </>
+    <EnvelopeParentDiv>
+      <Envelope />
+    </EnvelopeParentDiv>
+
+    <Dock>
+      <TextBox />
+      <PenguinIcon size={220} />
+    </Dock>
+  </>
+);
+
+export default function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/yes" element={<FinalPage />} />
+    </Routes>
   );
 }
-
-export default App;
